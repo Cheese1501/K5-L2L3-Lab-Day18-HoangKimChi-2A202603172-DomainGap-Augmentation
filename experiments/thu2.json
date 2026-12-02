@@ -1,0 +1,10 @@
+{
+  "note": "So với thu1, chỉ giảm synthetic từ 200 xuống 100 ảnh để kiểm tra giảm lệch phân bố về miền mô phỏng.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

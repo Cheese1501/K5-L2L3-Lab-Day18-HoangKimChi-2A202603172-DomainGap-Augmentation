@@ -1,0 +1,10 @@
+{
+  "note": "So với real_only, thêm 200 ảnh synthetic để kiểm tra liệu đa dạng ví dụ có cải thiện AP50 ảnh thật.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

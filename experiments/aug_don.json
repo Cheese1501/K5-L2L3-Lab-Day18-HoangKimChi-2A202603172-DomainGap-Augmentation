@@ -1,0 +1,17 @@
+{
+  "note": "Chỉ bật lật ngang xác suất 0.5 để kiểm tra tổng quát hóa với hướng xe và bố cục đường.",
+  "real": 1,
+  "synth": {
+    "count": 200,
+    "night": 0,
+    "fog": 0,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

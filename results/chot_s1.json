@@ -1,0 +1,85 @@
+{
+  "name": "chot_s1",
+  "protocol": 2,
+  "seed": 1,
+  "config": {
+    "note": "Giữ cấu hình aug_mosaic, chỉ đổi seed sang 1 để kiểm độ nhạy của kết quả và cách chọn synthetic.",
+    "real": 1,
+    "synth": {
+      "count": 200,
+      "night": 0,
+      "fog": 0,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "mosaic": 1.0
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 75,
+  "labels": "226bd856d1b3",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 36,
+        "tp": 12,
+        "fp": 1,
+        "ap50": 53.0,
+        "recall": 33.3,
+        "precision": 92.3
+      },
+      "car": {
+        "support": 102,
+        "tp": 62,
+        "fp": 14,
+        "ap50": 70.6,
+        "recall": 60.8,
+        "precision": 81.6
+      },
+      "all": {
+        "support": 138,
+        "tp": 74,
+        "fp": 15,
+        "ap50": 61.8,
+        "recall": 53.6,
+        "precision": 83.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 2,
+        "ap50": 98.4,
+        "recall": 92.3,
+        "precision": 92.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 91.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 4,
+        "ap50": 99.2,
+        "recall": 95.8,
+        "precision": 92.0
+      }
+    }
+  }
+}

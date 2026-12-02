@@ -1,0 +1,18 @@
+{
+  "note": "Chỉ thêm mosaic để kiểm tra nhiều vật nhỏ và bố cục mới có cải thiện phát hiện người và xe.",
+  "real": 1,
+  "synth": {
+    "count": 200,
+    "night": 0,
+    "fog": 0,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 1.0
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

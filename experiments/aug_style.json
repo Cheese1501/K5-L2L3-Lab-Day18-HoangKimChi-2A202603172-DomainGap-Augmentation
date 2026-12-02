@@ -1,0 +1,22 @@
+{
+  "note": "Thêm một bản sao synthetic với FDA tham chiếu train thật để kiểm tra gói tăng dữ liệu và giảm lệch màu.",
+  "real": 1,
+  "synth": {
+    "count": 200,
+    "night": 0,
+    "fog": 0,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 1.0
+  },
+  "offline": {
+    "copies": 1,
+    "style": "fda",
+    "apply_to": "synth"
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

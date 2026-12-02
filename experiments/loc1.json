@@ -1,0 +1,15 @@
+{
+  "note": "Chỉ đổi bộ lọc, bỏ ảnh đêm hoặc sương theo metadata để kiểm tra độ phù hợp của synthetic ngày rõ.",
+  "real": 1,
+  "synth": {
+    "count": 200,
+    "night": 0,
+    "fog": 0,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
